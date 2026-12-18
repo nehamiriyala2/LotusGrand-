@@ -94,23 +94,19 @@ p { margin: 0 0 16px; }
 .nav__links a:not(.btn) { color: #fff; text-decoration: none; padding: 12px 0; min-height: 44px; font-weight: 500; border-bottom: 1px solid rgba(255,255,255,.1); }
 .nav__call { margin-top: 12px; }
 
-/* ---------- Hero: split layout ---------- */
-.hero { display: grid; background: var(--brown); color: var(--cream); padding-top: 88px; }
-.hero__text { padding: 56px 20px 48px; display: flex; flex-direction: column; justify-content: center; }
-.hero h1 { font-weight: 600; line-height: 1.15; color: var(--cream); }
+/* ---------- Hero: brown stage, hotel name left, whole-building photo framed right ---------- */
+.hero { display: grid; gap: 32px; background: var(--brown); color: var(--cream); padding: 120px 20px 72px; }
+.hero__text { display: flex; flex-direction: column; justify-content: center; }
 .hero__sub { font-size: 18px; color: rgba(246,239,228,.85); max-width: 520px; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 16px; margin: 32px 0; }
 .badges { display: flex; flex-wrap: wrap; gap: 16px 24px; }
 .badges li { display: inline-flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 500; }
-/* Photo panel with a brown-to-transparent fade at the seam */
-.hero__photo { position: relative; min-height: 360px; overflow: hidden; }
-.hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
-.hero__photo::before { content: ""; position: absolute; z-index: 1; inset: 0 0 auto 0; height: 80px; background: linear-gradient(to bottom, var(--brown), transparent); }
+/* Photo keeps its natural 3:4 shape, so the full building and every sign stay visible (no cropping) */
+.hero__photo { position: relative; width: min(100%, 520px); aspect-ratio: 3 / 4; margin-inline: auto; border-radius: var(--radius); overflow: hidden; border: 1px solid rgba(200,146,74,.55); box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.hero__photo img { width: 100%; height: 100%; object-fit: cover; }
 @media (min-width: 960px) {
-  .hero { grid-template-columns: 45% 55%; min-height: 100svh; }
-  .hero__text { padding: 64px 32px 64px max(20px, calc((100vw - 1160px) / 2)); }
-  .hero__photo { min-height: 0; }
-  .hero__photo::before { inset: 0 auto 0 0; width: 160px; height: auto; background: linear-gradient(to right, var(--brown), transparent); }
+  .hero { grid-template-columns: 1.15fr .85fr; align-items: center; min-height: 100svh; padding: 112px max(20px, calc((100vw - 1160px) / 2)) 48px; gap: 48px; }
+  .hero__photo { width: auto; height: min(calc(100svh - 168px), 760px); min-height: 440px; justify-self: end; }
 }
 
 /* ---------- Booking bar ---------- */
@@ -292,15 +288,12 @@ input:user-invalid { border-color: #B3321B; }
 
 /* Hero: hotel name is the headline */
 .hero__name { display: flex; flex-direction: column; align-items: flex-start; margin: 0 0 16px; line-height: 1; text-transform: uppercase; }
-.hero__lotus { width: 72px; height: 72px; color: var(--gold); margin-bottom: 16px; }
-.hero__hotel { font: 600 clamp(16px, 2.4vw, 24px) var(--font-head); letter-spacing: .5em; color: var(--gold); }
+.hero__lotus { width: 80px; height: 80px; color: var(--gold); margin-bottom: 16px; }
+.hero__hotel { font: 600 clamp(18px, 2.4vw, 28px) var(--font-head); letter-spacing: .5em; color: var(--gold); }
 .hero__brand { font: 700 clamp(34px, 9.5vw, 56px) var(--font-head); letter-spacing: .03em; color: var(--cream); margin-top: 8px; white-space: nowrap; text-shadow: 0 2px 20px rgba(0,0,0,.35); }
 .hero__tag { font: 600 clamp(18px, 2vw, 24px) var(--font-head); color: #EBCB9C; margin-bottom: 16px; }
-.hero__photo img { object-position: 50% 28%; }
 @media (min-width: 960px) {
-  .hero { min-height: min(100svh, 920px); }
-  .hero__brand { font-size: clamp(34px, 3.5vw, 56px); }
-  .hero__photo::before { width: 120px; }   /* lighter fade so the signage stays clearly visible */
+  .hero__brand { font-size: clamp(40px, 4.6vw, 72px); }
 }
 .cta-row { margin-top: 40px; }
 .why { display: grid; gap: 24px; margin-bottom: 40px; }
