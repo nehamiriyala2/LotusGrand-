@@ -96,9 +96,11 @@
       <span class="logo__text"><small>HOTEL</small><strong>LOTUS GRAND</strong></span>
     </a>
     <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="about.html">About</a>
       <a href="rooms.html">Rooms</a>
       <a href="amenities.html">Amenities</a>
-      <a href="gallery.html">Gallery</a>
+      <a href="photos.html">Photos</a>
+      <a href="policies.html">Policies</a>
       <a href="location.html">Location</a>
       <a href="contact.html">Contact</a>
       <a href="tel:+919985977709" class="btn btn--gold nav__call">Call Now</a>
@@ -111,12 +113,16 @@
 
 <main id="main">
 
-<!-- ============ 2. HERO (split: brown text panel | facade photo) ============ -->
 <section class="hero" id="home">
   <div class="hero__text">
     <p class="label label--gold fade">3-Star Hotel · Tirupati</p>
-    <h1 class="fade">Comfort, Closer to Divine.</h1>
-    <p class="hero__sub fade">Warm, well-kept rooms minutes from the Tirumala bypass: a calm place to rest before and after your darshan.</p>
+    <h1 class="hero__name fade">
+      <svg class="hero__lotus" aria-hidden="true"><use href="#lotus"/></svg>
+      <span class="hero__hotel">Hotel</span>
+      <span class="hero__brand">Lotus Grand</span>
+    </h1>
+    <p class="hero__tag fade">Comfort, Closer to Divine.</p>
+    <p class="hero__sub fade">Warm, well-kept AC rooms minutes from the Tirumala bypass: a calm place to rest before and after your darshan.</p>
     <div class="hero__cta fade">
       <a class="btn btn--gold btn--lg" data-wa="Hello Hotel Lotus Grand, I would like to book a room." href="#">Book Now</a>
       <a class="btn btn--ghost btn--lg" href="tel:+919985977709">Call Now</a>
@@ -128,15 +134,10 @@
     </ul>
   </div>
   <div class="hero__photo">
-    <img src="images/hero-1086.webp"
-         srcset="images/hero-720.webp 720w, images/hero-1086.webp 1086w"
-         sizes="(min-width: 960px) 55vw, 100vw"
-         width="1086" height="1448" fetchpriority="high"
-         alt="Hotel Lotus Grand façade lit up at dusk in Tirupati">
+    <img src="images/hero-1086.webp" srcset="images/hero-720.webp 720w, images/hero-1086.webp 1086w" sizes="(min-width: 960px) 55vw, 100vw" width="1086" height="1448" fetchpriority="high" alt="Hotel Lotus Grand façade lit up at dusk in Tirupati">
   </div>
 </section>
 
-<!-- ============ 3. QUICK BOOKING BAR ============ -->
 <section class="booking" aria-label="Quick booking">
   <div class="container">
     <form class="booking__bar fade" id="bookingForm">
@@ -157,47 +158,73 @@
   </div>
 </section>
 
-<!-- ============ 4. ABOUT ============ -->
-<section class="section" id="about">
-  <div class="container about">
-    <div class="about__text fade">
-      <p class="label">Our Story</p>
-      <h2>A calm stay, a short drive from the Lord's hills</h2>
-      <p>Hotel Lotus Grand was built for pilgrims and travellers who want an honest, comfortable night's rest in Tirupati. Warm timber, soft light and quiet rooms set the tone from the moment you step in.</p>
-      <p>Our team is on hand around the clock, from early-morning darshan check-outs to late-night arrivals, so you can focus on the journey. Simple hospitality, thoughtfully done.</p>
-      <div class="stats">
-        <div><strong data-count="30">30</strong><span>Rooms*</span></div>
-        <div><strong data-count="5000">5000</strong><span>Guests served*</span></div>
-        <div><strong>4.5<small>★</small></strong><span>Guest rating*</span></div>
-      </div>
-      <p class="note">*Placeholder figures. Replace with real numbers.</p>
-    </div>
-    <div class="about__img fade">
-      <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=1600&q=80&h=2000" srcset="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=800&q=80&h=1000 800w, https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=1200&q=80&h=1500 1200w, https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=1600&q=80&h=2000 1600w" sizes="(min-width: 960px) 40vw, 100vw" width="1600" height="2000" alt="Hotel Lotus Grand reception and lobby" loading="lazy">
-    </div>
+<!-- ============ 6. AMENITIES ============ -->
+<section class="section section--dim" id="amenities">
+  <div class="container">
+    <header class="section__head fade"><p class="label">Amenities</p><h2>Everything you need, nothing you don't</h2></header>
+    <ul class="amen">
+      <li class="fade"><span class="ico"><svg><use href="#i-ac"/></svg></span>Air Conditioning</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-wifi"/></svg></span>Free Wi-Fi</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-food"/></svg></span>Free Breakfast</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-clock"/></svg></span>24/7 Reception</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-bolt"/></svg></span>Power Backup</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-car"/></svg></span>Parking</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-lift"/></svg></span>Lift</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-bell"/></svg></span>Room Service</li>
+      <li class="fade"><span class="ico"><svg><use href="#i-cctv"/></svg></span>CCTV Security</li>
+    </ul>
+    <p class="center cta-row"><a class="btn btn--outline" href="amenities.html">View all amenities</a></p>
   </div>
 </section>
 
 <div class="slats" role="presentation"></div>
 
-<section class="section section--dim" id="tariff">
-  <div class="container tariff">
-    <header class="section__head fade">
-      <p class="label">Rooms &amp; Tariff</p>
-      <h2>Honest rates, per night</h2>
-    </header>
-    <ul class="tariff__list">
-      <li class="fade"><span>Standard Room AC<small>Double occupancy</small></span><b>₹2,300</b></li>
-      <li class="fade"><span>Superior Room AC<small>Double occupancy</small></span><b>₹2,600</b></li>
-      <li class="fade"><span>Executive Room AC<small>Triple occupancy</small></span><b>₹3,500</b></li>
-      <li class="fade"><span>Family Suite Room AC<small>Up to 4 members</small></span><b>₹4,800</b></li>
-    </ul>
-    <p class="center fade"><a class="btn btn--outline" href="rooms.html">See all rooms</a></p>
+<section class="section" id="rooms">
+  <div class="container">
+    <header class="section__head fade"><p class="label">Rooms &amp; Tariff</p><h2>Rest easy, your way</h2></header>
+    <div class="grid grid--4">
+      <article class="card fade">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?fm=webp&fit=crop&w=1600&h=1200&q=80" srcset="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?fm=webp&fit=crop&w=800&h=600&q=80 800w, https://images.unsplash.com/photo-1631049307264-da0ec9d70304?fm=webp&fit=crop&w=1200&h=900&q=80 1200w, https://images.unsplash.com/photo-1631049307264-da0ec9d70304?fm=webp&fit=crop&w=1600&h=1200&q=80 1600w" sizes="(min-width: 1100px) 25vw, (min-width: 720px) 50vw, 100vw" width="1600" height="1200" alt="Standard AC room with a double bed" loading="lazy"></div>
+        <div class="card__body">
+          <h3>Standard Room AC</h3>
+          <ul class="ticks"><li>Air-conditioned</li><li>Double occupancy</li><li>Free Wi-Fi &amp; 24-hour hot water</li></ul>
+          <p class="price"><b>₹2,300</b> / night<span>Double occupancy</span></p>
+          <a class="btn btn--outline" data-wa="Hello, I would like to enquire about the Standard Room Room (₹2,300/night, double occupancy)." href="#">Enquire</a>
+        </div>
+      </article>
+      <article class="card fade">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?fm=webp&fit=crop&w=1600&h=1200&q=80" srcset="https://images.unsplash.com/photo-1566665797739-1674de7a421a?fm=webp&fit=crop&w=800&h=600&q=80 800w, https://images.unsplash.com/photo-1566665797739-1674de7a421a?fm=webp&fit=crop&w=1200&h=900&q=80 1200w, https://images.unsplash.com/photo-1566665797739-1674de7a421a?fm=webp&fit=crop&w=1600&h=1200&q=80 1600w" sizes="(min-width: 1100px) 25vw, (min-width: 720px) 50vw, 100vw" width="1600" height="1200" alt="Superior AC room with a comfortable bed" loading="lazy"></div>
+        <div class="card__body">
+          <h3>Superior Room AC</h3>
+          <ul class="ticks"><li>Air-conditioned</li><li>Double occupancy</li><li>Free Wi-Fi &amp; 24-hour hot water</li></ul>
+          <p class="price"><b>₹2,600</b> / night<span>Double occupancy</span></p>
+          <a class="btn btn--outline" data-wa="Hello, I would like to enquire about the Superior Room Room (₹2,600/night, double occupancy)." href="#">Enquire</a>
+        </div>
+      </article>
+      <article class="card fade">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?fm=webp&fit=crop&w=1600&h=1200&q=80" srcset="https://images.unsplash.com/photo-1618773928121-c32242e63f39?fm=webp&fit=crop&w=800&h=600&q=80 800w, https://images.unsplash.com/photo-1618773928121-c32242e63f39?fm=webp&fit=crop&w=1200&h=900&q=80 1200w, https://images.unsplash.com/photo-1618773928121-c32242e63f39?fm=webp&fit=crop&w=1600&h=1200&q=80 1600w" sizes="(min-width: 1100px) 25vw, (min-width: 720px) 50vw, 100vw" width="1600" height="1200" alt="Executive AC room with warm lighting" loading="lazy"></div>
+        <div class="card__body">
+          <h3>Executive Room AC</h3>
+          <ul class="ticks"><li>Air-conditioned</li><li>Triple occupancy</li><li>Free Wi-Fi &amp; 24-hour hot water</li></ul>
+          <p class="price"><b>₹3,500</b> / night<span>Triple occupancy</span></p>
+          <a class="btn btn--outline" data-wa="Hello, I would like to enquire about the Executive Room Room (₹3,500/night, triple occupancy)." href="#">Enquire</a>
+        </div>
+      </article>
+      <article class="card fade">
+        <div class="card__img"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?fm=webp&fit=crop&w=1600&h=1200&q=80" srcset="https://images.unsplash.com/photo-1590490360182-c33d57733427?fm=webp&fit=crop&w=800&h=600&q=80 800w, https://images.unsplash.com/photo-1590490360182-c33d57733427?fm=webp&fit=crop&w=1200&h=900&q=80 1200w, https://images.unsplash.com/photo-1590490360182-c33d57733427?fm=webp&fit=crop&w=1600&h=1200&q=80 1600w" sizes="(min-width: 1100px) 25vw, (min-width: 720px) 50vw, 100vw" width="1600" height="1200" alt="Spacious family suite" loading="lazy"></div>
+        <div class="card__body">
+          <h3>Family Suite Room AC</h3>
+          <ul class="ticks"><li>Air-conditioned</li><li>Up to 4 members</li><li>Free Wi-Fi &amp; 24-hour hot water</li></ul>
+          <p class="price"><b>₹4,800</b> / night<span>Up to 4 members</span></p>
+          <a class="btn btn--outline" data-wa="Hello, I would like to enquire about the Family Suite Room Room (₹4,800/night, up to 4 members)." href="#">Enquire</a>
+        </div>
+      </article>
+    </div>
+    <p class="note center">Check-out: 24 hours + 1 hour grace period. Beyond the grace period, full-day charges apply.</p>
   </div>
 </section>
 
 
-<!-- ============ 9. REVIEWS ============ -->
 <section class="section" id="reviews">
   <div class="container">
     <header class="section__head fade">
@@ -224,9 +251,28 @@
     <p class="note center">Placeholder testimonials. Replace with real guest reviews.</p>
   </div>
 </section>
+
+<section class="section" id="about">
+  <div class="container about">
+    <div class="about__text fade">
+      <p class="label">Our Story</p>
+      <h2>A calm stay, a short drive from the Lord's hills</h2>
+      <p>Hotel Lotus Grand was built for pilgrims and travellers who want an honest, comfortable night's rest in Tirupati. Warm timber, soft light and quiet rooms set the tone from the moment you step in.</p>
+      <p>Our team is on hand around the clock, from early-morning darshan check-outs to late-night arrivals, so you can focus on the journey. Simple hospitality, thoughtfully done.</p>
+      <div class="stats">
+        <div><strong data-count="30">30</strong><span>Rooms*</span></div>
+        <div><strong data-count="5000">5000</strong><span>Guests served*</span></div>
+        <div><strong>4.5<small>★</small></strong><span>Guest rating*</span></div>
+      </div>
+      <p class="note">*Placeholder figures. Replace with real numbers.</p>
+    </div>
+    <div class="about__img fade">
+      <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=1600&q=80&h=2000" srcset="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=800&q=80&h=1000 800w, https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=1200&q=80&h=1500 1200w, https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?fm=webp&fit=crop&w=1600&q=80&h=2000 1600w" sizes="(min-width: 960px) 40vw, 100vw" width="1600" height="2000" alt="Hotel Lotus Grand reception and lobby" loading="lazy">
+    </div>
+  </div>
+</section>
 </main>
 
-<!-- ============ 11. FOOTER ============ -->
 <footer class="footer">
   <div class="container footer__grid">
     <div>
@@ -239,9 +285,11 @@
     <div>
       <h4>Quick Links</h4>
       <ul>
+        <li><a href="about.html">About</a></li>
         <li><a href="rooms.html">Rooms</a></li>
         <li><a href="amenities.html">Amenities</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="policies.html">Policies</a></li>
         <li><a href="location.html">Location</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -272,4 +320,5 @@
 
 <script src="js/main.js"></script>
 </body>
+</html>
 </html>
